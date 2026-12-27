@@ -1,6 +1,6 @@
 # Fetches fortseed at a fixed commit and uses its rules. Until Ad1 exists, GNAT builds Ad2 first.
 #   make -j4 test                 ARCH=riscv64 or ARCH=aarch64 for another processor, with qemu-user
-FORTSEED_COMMIT := 89612c86b7dcaa684a7391e1d76b49ea1ac65b15
+FORTSEED_COMMIT := 46275b706b61b7ba1d23c1e85c486476e7d56d03
 FORTSEED ?= build/fortseed-$(FORTSEED_COMMIT)
 STAGE := ad2
 SOURCES := ad2.adb
