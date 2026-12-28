@@ -19,5 +19,5 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -q && sudo apt-get install -qy --no-install-recommends xxd gnat
+      - run: sudo apt-get update -q && sudo apt-get install -qy --no-install-recommends gnat
       - run: make -j4 test
