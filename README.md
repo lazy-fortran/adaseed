@@ -39,6 +39,10 @@ Rules that all languages share: [fortseed](https://github.com/lazy-fortran/forts
 
 Licensed under [MIT](LICENSE-MIT) or the [GPL](LICENSE-GPL-3) from version 3 on, the licence of GNAT, as you like (`MIT OR GPL-3.0-or-later`). MIT applies unless you choose the other one.
 
+## Origin
+
+Everything here was written for this project, by Christopher Albert with the help of AI programs. No code was copied or translated from another compiler. [Origin, prior art and licences](https://github.com/lazy-fortran/fortseed/blob/main/docs/origin.md) names the projects that built compilers from a few bytes before, above all [stage0](https://github.com/oriansj/stage0-posix), [GNU Mes](https://www.gnu.org/software/mes/) and [live-bootstrap](https://github.com/fosslinux/live-bootstrap), and the ideas that come from them.
+
 ## No warranty, no liability
 
 This applies whichever licence you choose, and in addition to its own terms:
