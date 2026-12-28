@@ -5,7 +5,7 @@ An Ada compiler that builds itself from a few bytes, without C.
 | Step | Written in | Translates | State |
 |---|---|---|---|
 | [fortseed](https://github.com/lazy-fortran/fortseed): seed, A1, A2, F0 | bytes, assembly | the Fortran of F0 | runs on three processors |
-| Ad1 | Fortran of F0 | the Ada of `ad2.adb` | after C1 and G1 |
+| Ad1 | Fortran of F0 | the Ada of `ad2.adb` | next |
 | Ad2, [ad2.adb](ad2.adb) | Ada, 11,100 tokens | a subset of Ada, itself | runs, translates itself |
 | Ad3 … | Ada | more of Ada | open |
 
@@ -31,7 +31,10 @@ holds programs whose output comes from the usual compiler (`NAME.expected`), and
 
 1. Ad1 in the Fortran of F0, for exactly the Ada of `ad2.adb`.
 2. The next files: packages, slices, access types, exceptions, generics.
-3. Decide which Ada is the aim: the part that GNAT itself is written in, which would open the path to GNAT, or SPARK for small proved programs.
+3. The aim is the Ada in which GNAT is written, so that our compiler translates GNAT. Its back end is the GCC of [cseed](https://github.com/lazy-fortran/cseed). The result is the command `gnat`.
+4. A list `steps` for FortOS.
+
+The [plan for all languages](https://github.com/lazy-fortran/fortseed/blob/main/docs/plan.md) puts this after Lua, C and Pascal.
 
 Open: what GNAT needs exactly. Its compiler part has not been measured separately from its library.
 
