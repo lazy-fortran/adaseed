@@ -1,0 +1,39 @@
+name = "adaseed"
+version = "0.1.0"
+license = "MIT OR GPL-3.0-or-later"
+description = "Tests of the Ada compiler from the seed. sh bootstrap.sh builds it, and the test calls it"
+
+[build]
+auto-executables = false
+auto-tests = false
+auto-examples = false
+
+[dependencies]
+fortseed = { git = "https://github.com/lazy-fortran/fortseed.git", rev = "364e948ca0685896377d4cafeda76b985492fe1b" }
+
+[[test]]
+name = "stage_2"
+source-dir = "test"
+main = "stage_2.f90"
+
+# fo reuses a passed test only while these stay the same
+[[extra.fo.inputs]]
+path = "bootstrap.sh"
+kind = "file"
+role = "test-fixture"
+[[extra.fo.inputs]]
+path = "ad2.adb"
+kind = "file"
+role = "test-fixture"
+[[extra.fo.inputs]]
+path = "host.adb"
+kind = "file"
+role = "test-fixture"
+[[extra.fo.inputs]]
+path = "host.ads"
+kind = "file"
+role = "test-fixture"
+[[extra.fo.inputs]]
+path = "tests"
+kind = "directory"
+role = "test-fixture"
